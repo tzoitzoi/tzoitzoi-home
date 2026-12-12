@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tzoitzoi — One identity. Different worlds.</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --labs-bg: #eef2ff;
+            --labs-border: #c7d2fe;
+            --labs-accent: #4f46e5;
+            --garden-bg: #ecfdf5;
+            --garden-border: #a7f3d0;
+            --garden-accent: #059669;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+            flex: 1;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e2e8f0;
+            color: #334155;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* Worlds Grid */
+        .worlds-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .world-card {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid transparent;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .world-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.08);
+        }
+
+        .card-labs {
+            background-color: var(--labs-bg);
+            border-color: var(--labs-border);
+        }
+
+        .card-labs .card-domain {
+            color: var(--labs-accent);
+        }
+
+        .card-garden {
+            background-color: var(--garden-bg);
+            border-color: var(--garden-border);
+        }
+
+        .card-garden .card-domain {
+            color: var(--garden-accent);
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .world-card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .world-card p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .card-domain {
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        /* About & Contact */
+        .info-section {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-section h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .info-section p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--text-main);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: opacity 0.2s;
+        }
+
+        .contact-btn:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Hero -->
+        <header>
+            <span class="badge">tzoitzoi.com</span>
+            <h1>Tzoitzoi</h1>
+            <p class="tagline">One identity. Different worlds.</p>
+        </header>
+
+        <!-- Two Worlds -->
+        <main class="worlds-grid">
+            <!-- Labs -->
+            <a href="https://labs.tzoitzoi.com" class="world-card card-labs">
+                <span class="card-icon">🤖</span>
+                <h2>Tzoitzoi Labs</h2>
+                <p>Texniti noimosyni, bots, automatismoi kai psifiaka ergaleia gia to mellon.</p>
+                <span class="card-domain">labs.tzoitzoi.com &rarr;</span>
+            </a>
+
+            <!-- Garden -->
+            <a href="https://garden.tzoitzoi.com" class="world-card card-garden">
+                <span class="card-icon">🌱</span>
+                <h2>Tzoitzoi Garden</h2>
+                <p>Oikologia, gi, kalliergeia kai koinotita me sebasmo sto periballon.</p>
+                <span class="card-domain">garden.tzoitzoi.com &rarr;</span>
+            </a>
+        </main>
+
+        <!-- About & Contact -->
+        <section class="info-section">
+            <h3>Sxetika me to Tzoitzoi</h3>
+            <p>
+                To Tzoitzoi einai enas eniaios xoros pou enonei dyo fainomenika diaforetikous kosmous: tin texnologiki kainotomia kai tin epafi me ti fysi. Eite psaxnete lyseis AI eite idees gia ti gi, eiste sto sosto simeio.
+            </p>
+            <div style="margin-top: 1.5rem;">
+                <a href="mailto:hello@tzoitzoi.com" class="contact-btn">Epikoinonia: hello@tzoitzoi.com</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 Tzoitzoi. Ola ta dikaiomata diatirountai.
+    </footer>
+
+</body>
+</html>
