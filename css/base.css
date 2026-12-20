@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Base Styles & Layout — TzoiTzoi Hub
+   Reset, typography defaults, page shell, header, footer, and accessibility.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* Global keyboard focus styling */
+:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 3px;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 4rem 1.5rem 3rem;
+    flex: 1;
+}
+
+/* Hero Header */
+.site-header {
+    text-align: center;
+    margin-bottom: 3.25rem;
+}
+
+.site-domain {
+    display: inline-block;
+    background: var(--badge-bg);
+    color: var(--badge-text);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-pill);
+    margin-bottom: 1rem;
+    letter-spacing: 0.04em;
+}
+
+.site-header h1 {
+    font-size: clamp(2.25rem, 6vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+/* Main Content Rhythm */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3.25rem;
+}
+
+/* Shared Section Headings */
+.section-header {
+    margin-bottom: 1.25rem;
+}
+
+.section-header h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.25rem;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+/* Visually hidden helper for screen readers */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Responsive Spacing */
+@media (max-width: 600px) {
+    .container {
+        padding: 2.5rem 1.125rem 2rem;
+    }
+
+    .site-header {
+        margin-bottom: 2.25rem;
+    }
+
+    .main-content {
+        gap: 2.25rem;
+    }
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

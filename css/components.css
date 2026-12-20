@@ -1,0 +1,210 @@
+/* ==========================================================================
+   Components — TzoiTzoi Hub
+   World cards, live project showcase cards, and About/Info section.
+   ========================================================================== */
+
+/* ---------- Worlds Grid & Cards ---------- */
+.worlds-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 1.5rem;
+}
+
+.world-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid transparent;
+    box-shadow: var(--shadow-card);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.world-card:hover,
+.world-card:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.card-labs {
+    background-color: var(--labs-bg);
+    border-color: var(--labs-border);
+}
+
+.card-labs .card-domain {
+    color: var(--labs-accent);
+}
+
+.card-gamer {
+    background-color: var(--gamer-bg);
+    border-color: var(--gamer-border);
+}
+
+.card-gamer .card-domain {
+    color: var(--gamer-accent);
+}
+
+.card-icon {
+    font-size: 2rem;
+    line-height: 1;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.world-card h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.35rem;
+}
+
+.world-card .subtitle {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-main);
+    margin-bottom: 0.75rem;
+}
+
+.world-card p {
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.card-domain {
+    margin-top: auto;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* ---------- Live Projects Section ---------- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.25rem;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.75rem;
+    box-shadow: var(--shadow-card);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--border-strong);
+}
+
+.project-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+.project-icon {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--status-live-bg);
+    color: var(--status-live-text);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.65rem;
+    border-radius: var(--radius-pill);
+    letter-spacing: 0.02em;
+}
+
+.project-card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.4rem;
+}
+
+.project-card p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    margin-bottom: 1.25rem;
+}
+
+.project-link {
+    margin-top: auto;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--labs-accent);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    word-break: break-word;
+}
+
+/* ---------- About / Info Section ---------- */
+.info-section {
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 2.25rem 2.5rem;
+    box-shadow: var(--shadow-card);
+}
+
+.info-section h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+}
+
+.info-section p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.info-status {
+    margin-top: 1.5rem;
+}
+
+.coming-soon-badge {
+    display: inline-block;
+    background: var(--surface-subtle);
+    color: var(--badge-text);
+    border: 1px solid var(--border-color);
+    padding: 0.55rem 1.1rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+/* ---------- Mobile Card Refinements ---------- */
+@media (max-width: 600px) {
+    .world-card {
+        padding: 1.5rem;
+    }
+
+    .project-card {
+        padding: 1.35rem 1.4rem;
+    }
+
+    .info-section {
+        padding: 1.65rem 1.4rem;
+    }
+}

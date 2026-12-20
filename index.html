@@ -3,235 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/tzoitzoi-favicon-transparent.png">
+    <meta name="description" content="TzoiTzoi — One identity. Different worlds. Explore TzoiTzoi Labs (AI, Data &amp; Automation), TzoiTzoi Gamer (Gaming &amp; Twitch), and live online projects.">
+    <meta property="og:title" content="TzoiTzoi — One identity. Different worlds.">
+    <meta property="og:description" content="A central hub connecting TzoiTzoi Labs, TzoiTzoi Gamer, and live interactive projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tzoitzoi.com/">
+    <meta property="og:site_name" content="TzoiTzoi">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="tzoitzoi-favicon-transparent.png">
     <title>TzoiTzoi — One identity. Different worlds.</title>
-    <style>
-        :root {
-            --bg-color: #f8fafc;
-            --text-main: #0f172a;
-            --text-muted: #64748b;
-            --labs-bg: #eef2ff;
-            --labs-border: #c7d2fe;
-            --labs-accent: #4f46e5;
-            --gamer-bg: #ecfdf5;
-            --gamer-border: #a7f3d0;
-            --gamer-accent: #059669;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 4rem 1.5rem;
-            flex: 1;
-        }
-
-        /* Hero Section */
-        header {
-            text-align: center;
-            margin-bottom: 3.5rem;
-        }
-
-        .badge {
-            display: inline-block;
-            background: #e2e8f0;
-            color: #334155;
-            font-size: 0.8rem;
-            font-weight: 600;
-            padding: 0.3rem 0.8rem;
-            border-radius: 999px;
-            margin-bottom: 1rem;
-            letter-spacing: 0.5px;
-        }
-
-        h1 {
-            font-size: 3rem;
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            margin-bottom: 0.5rem;
-        }
-
-        .tagline {
-            font-size: 1.25rem;
-            color: var(--text-muted);
-            font-weight: 400;
-        }
-
-        /* Worlds Grid */
-        .worlds-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: 4rem;
-        }
-
-        .world-card {
-            display: block;
-            text-decoration: none;
-            color: inherit;
-            padding: 2rem;
-            border-radius: 16px;
-            border: 1px solid transparent;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .world-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.08);
-        }
-
-        .card-labs {
-            background-color: var(--labs-bg);
-            border-color: var(--labs-border);
-        }
-
-        .card-labs .card-domain {
-            color: var(--labs-accent);
-        }
-
-        .card-gamer {
-            background-color: var(--gamer-bg);
-            border-color: var(--gamer-border);
-        }
-
-        .card-gamer .card-domain {
-            color: var(--gamer-accent);
-        }
-
-        .card-icon {
-            font-size: 2rem;
-            margin-bottom: 1rem;
-            display: block;
-        }
-
-        .world-card h2 {
-            font-size: 1.5rem;
-            margin-bottom: 0.35rem;
-        }
-
-        .world-card .subtitle {
-            font-weight: 600;
-            font-size: 0.9rem;
-            color: var(--text-main);
-            margin-bottom: 0.75rem;
-        }
-
-        .world-card p {
-            color: var(--text-muted);
-            margin-bottom: 1.5rem;
-            font-size: 0.95rem;
-        }
-
-        .card-domain {
-            font-weight: 600;
-            font-size: 0.9rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-
-        /* About & Contact */
-        .info-section {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 16px;
-            padding: 2.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .info-section h3 {
-            font-size: 1.25rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .info-section p {
-            color: var(--text-muted);
-            margin-bottom: 1rem;
-        }
-
-        .contact-btn {
-            display: inline-block;
-            background: var(--text-main);
-            color: #ffffff;
-            text-decoration: none;
-            padding: 0.75rem 1.5rem;
-            border-radius: 8px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: opacity 0.2s;
-        }
-
-        .contact-btn:hover {
-            opacity: 0.85;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: var(--text-muted);
-            font-size: 0.85rem;
-        }
-    </style>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
 
     <div class="container">
         <!-- Hero -->
-        <header>
-            <span class="badge">TzoiTzoi.com</span>
+        <header class="site-header">
+            <span class="site-domain">TzoiTzoi.com</span>
             <h1>TzoiTzoi</h1>
             <p class="tagline">One identity. Different worlds.</p>
         </header>
 
-        <!-- Two Worlds -->
-        <main class="worlds-grid">
-            <!-- Labs -->
-            <a href="https://labs.tzoitzoi.com" class="world-card card-labs">
-                <span class="card-icon">🤖</span>
-                <h2>TzoiTzoi Labs</h2>
-                <div class="subtitle">AI · Data · Automation</div>
-                <p>Exploring artificial intelligence, data workflows, and smart automation tools.</p>
-                <span class="card-domain">Enter Lab Zone &rarr;</span>
-            </a>
+        <main class="main-content">
+            <!-- Two Worlds -->
+            <section class="worlds-grid" aria-label="TzoiTzoi Worlds">
+                <!-- Labs -->
+                <a id="world-labs" href="https://labs.tzoitzoi.com" class="world-card card-labs">
+                    <span class="card-icon" aria-hidden="true">🤖</span>
+                    <h2>TzoiTzoi Labs</h2>
+                    <div class="subtitle">AI · Data · Automation</div>
+                    <p>Exploring artificial intelligence, data workflows, and smart automation tools.</p>
+                    <span class="card-domain">Enter Lab Zone <span aria-hidden="true">&rarr;</span></span>
+                </a>
 
-            <!-- Gamer -->
-            <a href="https://gamer.tzoitzoi.com" class="world-card card-gamer">
-                <span class="card-icon">🎮</span>
-                <h2>TzoiTzoi Gamer</h2>
-                <div class="subtitle">Gaming · Twitch · Community</div>
-                <p>Live streams, gameplay sessions, and a welcoming community for gamers.</p>
-                <span class="card-domain">Enter Gaming Zone &rarr;</span>
-            </a>
+                <!-- Gamer -->
+                <a id="world-gamer" href="https://gamer.tzoitzoi.com" class="world-card card-gamer">
+                    <span class="card-icon" aria-hidden="true">🎮</span>
+                    <h2>TzoiTzoi Gamer</h2>
+                    <div class="subtitle">Gaming · Twitch · Community</div>
+                    <p>Live streams, gameplay sessions, and a welcoming community for gamers.</p>
+                    <span class="card-domain">Enter Gaming Zone <span aria-hidden="true">&rarr;</span></span>
+                </a>
+            </section>
+
+            <!-- Live Projects -->
+            <section class="projects-section" aria-labelledby="projects-heading">
+                <div class="section-header">
+                    <h2 id="projects-heading">Live Projects</h2>
+                    <p>Explore interactive projects and web apps currently online.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- TzoiTzoi Game -->
+                    <a id="project-game" href="https://game.tzoitzoi.com/" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card-top">
+                            <span class="project-icon" aria-hidden="true">🕹️</span>
+                            <span class="project-status">Online</span>
+                        </div>
+                        <h3>TzoiTzoi Game</h3>
+                        <p>Play and explore the live web game project hosted on the TzoiTzoi network.</p>
+                        <span class="project-link">
+                            game.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
+                            <span class="sr-only"> (opens in a new tab)</span>
+                        </span>
+                    </a>
+
+                    <!-- AetherForge -->
+                    <a id="project-aetherforge" href="https://aetherforge.tzoitzoi.com/" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card-top">
+                            <span class="project-icon" aria-hidden="true">⚒️</span>
+                            <span class="project-status">Online</span>
+                        </div>
+                        <h3>AetherForge</h3>
+                        <p>Visit AetherForge live online — an active project from the TzoiTzoi ecosystem.</p>
+                        <span class="project-link">
+                            aetherforge.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
+                            <span class="sr-only"> (opens in a new tab)</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- About & Contact -->
+            <section class="info-section" aria-labelledby="about-heading">
+                <h2 id="about-heading">About TzoiTzoi</h2>
+                <p>
+                    TzoiTzoi is a central hub bringing two distinct worlds under one roof: technical innovation through AI and automation, and the energy of live gaming and community.
+                </p>
+                <div class="info-status">
+                    <span class="coming-soon-badge">Contact · Coming Soon</span>
+                </div>
+            </section>
         </main>
-
-        <!-- About & Contact -->
-        <section class="info-section">
-            <h3>About TzoiTzoi</h3>
-            <p>
-                TzoiTzoi is a central hub bringing two distinct worlds under one roof: technical innovation through AI and automation, and the energy of live gaming and community.
-            </p>
-            <div style="margin-top: 1.5rem;">
-                <a>Comming Soon</a>
-            </div>
-        </section>
     </div>
 
-    <footer>
+    <footer class="site-footer">
         &copy; 2026 TzoiTzoi. All rights reserved.
     </footer>
 
