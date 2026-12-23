@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Base Styles & Layout — TzoiTzoi Hub
-   Reset, typography defaults, page shell, header, footer, and accessibility.
+   Base Styles & Layout — TzoiTzoi Personal Hub
+   Reset, subtle organic surface warmth, bio header, section rhythm, a11y.
    ========================================================================== */
 
 *,
@@ -11,21 +11,30 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: var(--font-sans);
-    background-color: var(--bg-color);
-    color: var(--text-main);
-    line-height: 1.6;
+    background-color: var(--bg-canvas);
+    background-image:
+        radial-gradient(ellipse 68% 42% at 15% 0%, var(--bg-ambient-labs), transparent 65%),
+        radial-gradient(ellipse 68% 42% at 85% 0%, var(--bg-ambient-gamer), transparent 65%);
+    background-attachment: fixed;
+    color: var(--text-primary);
+    line-height: 1.65;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
 }
 
 /* Global keyboard focus styling */
 :focus-visible {
-    outline: 3px solid var(--focus-ring);
+    outline: 2.5px solid var(--focus-ring);
     outline-offset: 3px;
 }
 
@@ -33,72 +42,145 @@ body {
     width: 100%;
     max-width: var(--container-max);
     margin: 0 auto;
-    padding: 4rem 1.5rem 3rem;
+    padding: 3.75rem 1.5rem 2.5rem;
     flex: 1;
 }
 
-/* Hero Header */
-.site-header {
+/* ---------- Profile / Bio Header ---------- */
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    margin-bottom: 3.25rem;
+    margin-bottom: 3rem;
 }
 
-.site-domain {
-    display: inline-block;
-    background: var(--badge-bg);
-    color: var(--badge-text);
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 0.3rem 0.85rem;
-    border-radius: var(--radius-pill);
-    margin-bottom: 1rem;
-    letter-spacing: 0.04em;
+.profile-avatar {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    background: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-avatar);
+    display: grid;
+    place-items: center;
+    margin-bottom: 1.25rem;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
-.site-header h1 {
-    font-size: clamp(2.25rem, 6vw, 3rem);
+.profile-avatar:hover {
+    transform: translateY(-2px) scale(1.02);
+}
+
+.profile-avatar svg {
+    width: 52px;
+    height: 52px;
+    display: block;
+}
+
+.profile-header h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 2.65rem);
     font-weight: 800;
-    letter-spacing: -0.03em;
-    line-height: 1.15;
-    margin-bottom: 0.5rem;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+    color: var(--text-primary);
+    margin-bottom: 0.4rem;
 }
 
-.tagline {
-    font-size: clamp(1.05rem, 2.5vw, 1.25rem);
-    color: var(--text-muted);
-    font-weight: 400;
+.profile-meta {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+    color: var(--text-tertiary);
+    margin-bottom: 1.25rem;
 }
 
-/* Main Content Rhythm */
+.profile-handle {
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.meta-sep {
+    opacity: 0.5;
+    user-select: none;
+}
+
+.profile-bio {
+    max-width: 560px;
+    font-size: clamp(0.98rem, 2.2vw, 1.06rem);
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 1.35rem;
+}
+
+.profile-tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.profile-tags li {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    padding: 0.3rem 0.78rem;
+    border-radius: var(--radius-pill);
+    box-shadow: var(--shadow-sm);
+}
+
+/* ---------- Main Content Rhythm ---------- */
 .main-content {
     display: flex;
     flex-direction: column;
-    gap: 3.25rem;
+    gap: 2.75rem;
 }
 
 /* Shared Section Headings */
 .section-header {
-    margin-bottom: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-bottom: 1rem;
+}
+
+.section-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-tertiary);
 }
 
 .section-header h2 {
-    font-size: 1.35rem;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    margin-bottom: 0.25rem;
+    color: var(--text-primary);
 }
 
 .section-header p {
-    color: var(--text-muted);
-    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
 }
 
-/* Footer */
+/* ---------- Footer ---------- */
 .site-footer {
     text-align: center;
-    padding: 2rem 1.5rem;
-    color: var(--text-muted);
-    font-size: 0.85rem;
+    padding: 2rem 1.5rem 2.5rem;
+    color: var(--text-tertiary);
+    font-size: 0.84rem;
 }
 
 /* Visually hidden helper for screen readers */
@@ -114,22 +196,32 @@ body {
     border: 0;
 }
 
-/* Responsive Spacing */
+/* ---------- Responsive Spacing ---------- */
 @media (max-width: 600px) {
     .container {
         padding: 2.5rem 1.125rem 2rem;
     }
 
-    .site-header {
+    .profile-header {
         margin-bottom: 2.25rem;
     }
 
+    .profile-avatar {
+        width: 68px;
+        height: 68px;
+    }
+
+    .profile-avatar svg {
+        width: 46px;
+        height: 46px;
+    }
+
     .main-content {
-        gap: 2.25rem;
+        gap: 2.15rem;
     }
 }
 
-/* Respect user motion preferences */
+/* ---------- Respect User Motion Preferences ---------- */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

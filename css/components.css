@@ -1,13 +1,13 @@
 /* ==========================================================================
-   Components — TzoiTzoi Hub
-   World cards, live project showcase cards, and About/Info section.
+   Components — TzoiTzoi Personal Hub
+   World cards, live project links, bio/story card, and share actions.
    ========================================================================== */
 
 /* ---------- Worlds Grid & Cards ---------- */
 .worlds-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    gap: 1.15rem;
 }
 
 .world-card {
@@ -15,78 +15,149 @@
     flex-direction: column;
     text-decoration: none;
     color: inherit;
-    padding: 2rem;
+    padding: 1.65rem;
     border-radius: var(--radius-lg);
-    border: 1px solid transparent;
+    border: 1px solid var(--border-subtle);
     box-shadow: var(--shadow-card);
-    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+    transition:
+        transform var(--transition-fast),
+        box-shadow var(--transition-fast),
+        background-color var(--transition-fast),
+        border-color var(--transition-fast);
 }
 
 .world-card:hover,
 .world-card:focus-visible {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     box-shadow: var(--shadow-card-hover);
 }
 
+.world-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1.1rem;
+}
+
+.world-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.world-icon svg {
+    width: 22px;
+    height: 22px;
+    display: block;
+}
+
+.world-arrow {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(24, 24, 27, 0.06);
+    transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.world-arrow svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.world-card:hover .world-arrow,
+.world-card:focus-visible .world-arrow {
+    transform: translate(2px, -2px);
+    background: #ffffff;
+}
+
+/* Labs Theme */
 .card-labs {
-    background-color: var(--labs-bg);
+    background-color: var(--labs-tint);
     border-color: var(--labs-border);
 }
 
+.card-labs:hover,
+.card-labs:focus-visible {
+    background-color: var(--labs-tint-hover);
+}
+
+.card-labs .world-icon {
+    background-color: var(--labs-icon-bg);
+    color: var(--labs-accent);
+}
+
+.card-labs .world-arrow,
 .card-labs .card-domain {
     color: var(--labs-accent);
 }
 
+/* Gamer Theme */
 .card-gamer {
-    background-color: var(--gamer-bg);
+    background-color: var(--gamer-tint);
     border-color: var(--gamer-border);
 }
 
+.card-gamer:hover,
+.card-gamer:focus-visible {
+    background-color: var(--gamer-tint-hover);
+}
+
+.card-gamer .world-icon {
+    background-color: var(--gamer-icon-bg);
+    color: var(--gamer-accent);
+}
+
+.card-gamer .world-arrow,
 .card-gamer .card-domain {
     color: var(--gamer-accent);
 }
 
-.card-icon {
-    font-size: 2rem;
-    line-height: 1;
-    margin-bottom: 1rem;
-    display: inline-block;
-}
-
-.world-card h2 {
-    font-size: 1.5rem;
+.world-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.28rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    margin-bottom: 0.35rem;
+    color: var(--text-primary);
+    margin-bottom: 0.2rem;
 }
 
 .world-card .subtitle {
+    font-size: 0.83rem;
     font-weight: 600;
-    font-size: 0.9rem;
-    color: var(--text-main);
-    margin-bottom: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.7rem;
 }
 
 .world-card p {
-    color: var(--text-muted);
-    margin-bottom: 1.5rem;
-    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin-bottom: 1.35rem;
 }
 
 .card-domain {
     margin-top: auto;
-    font-weight: 600;
-    font-size: 0.9rem;
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 0.82rem;
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.35rem;
 }
 
 /* ---------- Live Projects Section ---------- */
-.projects-grid {
+.projects-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    gap: 1rem;
 }
 
 .project-card {
@@ -94,19 +165,24 @@
     flex-direction: column;
     text-decoration: none;
     color: inherit;
-    background-color: var(--surface-color);
-    border: 1px solid var(--border-color);
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-subtle);
     border-radius: var(--radius-md);
-    padding: 1.5rem 1.75rem;
+    padding: 1.35rem 1.45rem;
     box-shadow: var(--shadow-card);
-    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+    transition:
+        transform var(--transition-fast),
+        box-shadow var(--transition-fast),
+        border-color var(--transition-fast),
+        background-color var(--transition-fast);
 }
 
 .project-card:hover,
 .project-card:focus-visible {
-    transform: translateY(-3px);
+    transform: translateY(-2px);
     box-shadow: var(--shadow-card-hover);
     border-color: var(--border-strong);
+    background-color: var(--surface-hover);
 }
 
 .project-card-top {
@@ -114,97 +190,177 @@
     align-items: center;
     justify-content: space-between;
     gap: 0.75rem;
-    margin-bottom: 0.85rem;
+    margin-bottom: 0.9rem;
 }
 
 .project-icon {
-    font-size: 1.5rem;
-    line-height: 1;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background-color: var(--surface-subtle);
+    color: var(--text-primary);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.project-icon svg {
+    width: 19px;
+    height: 19px;
+    display: block;
 }
 
 .project-status {
     display: inline-flex;
     align-items: center;
+    gap: 0.38rem;
     background-color: var(--status-live-bg);
     color: var(--status-live-text);
-    font-size: 0.75rem;
+    font-size: 0.74rem;
     font-weight: 600;
-    padding: 0.2rem 0.65rem;
+    padding: 0.22rem 0.65rem;
     border-radius: var(--radius-pill);
-    letter-spacing: 0.02em;
+    letter-spacing: 0.015em;
+}
+
+.status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--status-live-dot);
+    flex-shrink: 0;
 }
 
 .project-card h3 {
-    font-size: 1.15rem;
+    font-family: var(--font-display);
+    font-size: 1.08rem;
     font-weight: 700;
     letter-spacing: -0.015em;
-    margin-bottom: 0.4rem;
+    color: var(--text-primary);
+    margin-bottom: 0.35rem;
 }
 
 .project-card p {
-    color: var(--text-muted);
-    font-size: 0.92rem;
-    margin-bottom: 1.25rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.58;
+    margin-bottom: 1.15rem;
 }
 
 .project-link {
     margin-top: auto;
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: var(--labs-accent);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
     word-break: break-word;
+    transition: color var(--transition-fast);
 }
 
-/* ---------- About / Info Section ---------- */
-.info-section {
-    background: var(--surface-color);
-    border: 1px solid var(--border-color);
+.project-card:hover .project-link,
+.project-card:focus-visible .project-link {
+    color: var(--labs-accent);
+}
+
+/* ---------- Bio / Story & Connect Card ---------- */
+.bio-card {
+    background: var(--surface-card);
+    border: 1px solid var(--border-subtle);
     border-radius: var(--radius-lg);
-    padding: 2.25rem 2.5rem;
+    padding: 1.85rem 2rem;
     box-shadow: var(--shadow-card);
 }
 
-.info-section h2 {
-    font-size: 1.35rem;
+.bio-card h2 {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    margin-bottom: 0.75rem;
+    color: var(--text-primary);
+    margin-bottom: 0.65rem;
 }
 
-.info-section p {
-    color: var(--text-muted);
-    font-size: 0.95rem;
+.bio-card p {
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.7;
 }
 
-.info-status {
-    margin-top: 1.5rem;
+.bio-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin-top: 1.4rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border-subtle);
 }
 
-.coming-soon-badge {
-    display: inline-block;
-    background: var(--surface-subtle);
-    color: var(--badge-text);
-    border: 1px solid var(--border-color);
-    padding: 0.55rem 1.1rem;
-    border-radius: var(--radius-sm);
+.share-btn {
+    appearance: none;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
     font-weight: 600;
-    font-size: 0.875rem;
+    color: var(--text-primary);
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    cursor: pointer;
+    transition:
+        background-color var(--transition-fast),
+        border-color var(--transition-fast),
+        transform var(--transition-fast);
 }
 
-/* ---------- Mobile Card Refinements ---------- */
+.share-btn:hover,
+.share-btn:focus-visible {
+    background: var(--surface-hover);
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+}
+
+.share-btn svg {
+    width: 15px;
+    height: 15px;
+    display: block;
+}
+
+.share-btn[data-copied="true"] {
+    background: var(--status-live-bg);
+    border-color: var(--gamer-border);
+    color: var(--status-live-text);
+}
+
+.contact-note {
+    font-size: 0.84rem;
+    color: var(--text-tertiary);
+    font-weight: 500;
+}
+
+/* ---------- Mobile Refinements ---------- */
 @media (max-width: 600px) {
     .world-card {
-        padding: 1.5rem;
+        padding: 1.4rem;
     }
 
     .project-card {
-        padding: 1.35rem 1.4rem;
+        padding: 1.25rem;
     }
 
-    .info-section {
-        padding: 1.65rem 1.4rem;
+    .bio-card {
+        padding: 1.5rem 1.35rem;
+    }
+
+    .bio-actions {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
