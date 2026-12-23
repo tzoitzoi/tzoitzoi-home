@@ -3,88 +3,324 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="TzoiTzoi — One identity, two worlds. Personal hub connecting TzoiTzoi Labs (AI, Data &amp; Automation), TzoiTzoi Gamer (Gaming &amp; Streams), TzoiTzoi Kids, and live web projects.">
-    <meta property="og:title" content="TzoiTzoi — One identity. Two worlds.">
-    <meta property="og:description" content="Personal hub connecting TzoiTzoi Labs, TzoiTzoi Gamer, TzoiTzoi Kids, and live interactive web projects.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://get.geojs.io https://api.country.is; base-uri 'self'; form-action 'self'; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="TzoiTzoi (tzoitzoi.com) — Personal brand of Themistoklis Panagiotis Mantzios. Supply Chain &amp; Operations professional bridging warehouse operations, logistics, and public procurement with SoftOne ERP, KPI reporting, and practical AI automation.">
+    <meta property="og:title" content="TzoiTzoi · tzoitzoi.com — Supply Chain, Operations &amp; AI Systems">
+    <meta property="og:description" content="Turning complex warehouse, logistics, and procurement operations into clear, reliable systems — plus the TzoiTzoi Labs, Kids, and Gamer ecosystem.">
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://tzoitzoi.com/">
-    <meta property="og:site_name" content="TzoiTzoi">
+    <meta property="og:site_name" content="TzoiTzoi · tzoitzoi.com">
     <meta name="twitter:card" content="summary">
     <link rel="icon" type="image/png" href="tzoitzoi-favicon-transparent.png">
-    <title>TzoiTzoi — One identity. Two worlds.</title>
+    <title>TzoiTzoi · tzoitzoi.com — Supply Chain, Operations &amp; AI Systems</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;1,7..72,500&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
 
-    <div class="container">
-        <!-- Top Utility Bar: Language Switcher -->
-        <div class="top-bar">
-            <div class="lang-switcher" role="group" aria-label="Language selection">
-                <button id="lang-el" type="button" class="lang-btn" data-lang="el" aria-pressed="false">ΕΛ</button>
-                <button id="lang-en" type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+    <!-- Sticky Editorial Navigation -->
+    <header class="site-nav">
+        <div class="container site-nav-inner">
+            <a id="brand-home-link" href="#top" class="brand-lockup" aria-label="TzoiTzoi — tzoitzoi.com Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="23" cy="32" r="15.5" stroke="#1F3D7A" stroke-width="3.2"/>
+                        <ellipse cx="23" cy="32" rx="7.2" ry="15.5" stroke="#1F3D7A" stroke-width="2.4"/>
+                        <path d="M8.5 32H37.5" stroke="#1F3D7A" stroke-width="2.4"/>
+                        <circle cx="41" cy="32" r="15.5" fill="#FFFFFF" stroke="#156449" stroke-width="3.2"/>
+                        <path d="M34.5 30.5H38.5M36.5 28.5V32.5" stroke="#156449" stroke-width="2.4" stroke-linecap="round"/>
+                        <circle cx="45.2" cy="29.6" r="1.5" fill="#156449"/>
+                        <circle cx="47.8" cy="32.2" r="1.5" fill="#156449"/>
+                        <path d="M33.2 26.8H48.8C50.4 26.8 51.6 28.1 51.5 29.7L50.8 35.8C50.6 37.5 48.6 38.4 47.2 37.3L44.8 35.4H37.2L34.8 37.3C33.4 38.4 31.4 37.5 31.2 35.8L30.5 29.7C30.4 28.1 31.6 26.8 33.2 26.8Z" stroke="#156449" stroke-width="2.2" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name">TzoiTzoi</span>
+                    <span class="brand-sub">tzoitzoi.com</span>
+                </span>
+            </a>
+
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="#approach" data-i18n="navApproach">Approach</a></li>
+                    <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
+                    <li><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="lang-switcher" role="group" aria-label="Language selection">
+                    <button id="lang-el" type="button" class="lang-btn" data-lang="el" aria-pressed="false">ΕΛ</button>
+                    <button id="lang-en" type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+                </div>
+                <a id="nav-cta" href="#contact" class="btn btn--primary btn--sm nav-cta-btn" data-i18n="navCta">Connect</a>
             </div>
         </div>
+    </header>
 
-        <!-- Personal Profile / Bio Hero -->
-        <header class="profile-header">
-            <div class="profile-avatar" aria-hidden="true">
-                <!-- Dual-world brand mark inspired by the TzoiTzoi favicon -->
-                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="23" cy="32" r="15.5" stroke="#3645B5" stroke-width="3.2"/>
-                    <ellipse cx="23" cy="32" rx="7.2" ry="15.5" stroke="#3645B5" stroke-width="2.4"/>
-                    <path d="M8.5 32H37.5" stroke="#3645B5" stroke-width="2.4"/>
-                    <circle cx="41" cy="32" r="15.5" fill="#FFFFFF" stroke="#0B7550" stroke-width="3.2"/>
-                    <path d="M34.5 30.5H38.5M36.5 28.5V32.5" stroke="#0B7550" stroke-width="2.4" stroke-linecap="round"/>
-                    <circle cx="45.2" cy="29.6" r="1.5" fill="#0B7550"/>
-                    <circle cx="47.8" cy="32.2" r="1.5" fill="#0B7550"/>
-                    <path d="M33.2 26.8H48.8C50.4 26.8 51.6 28.1 51.5 29.7L50.8 35.8C50.6 37.5 48.6 38.4 47.2 37.3L44.8 35.4H37.2L34.8 37.3C33.4 38.4 31.4 37.5 31.2 35.8L30.5 29.7C30.4 28.1 31.6 26.8 33.2 26.8Z" stroke="#0B7550" stroke-width="2.2" stroke-linejoin="round"/>
-                </svg>
-            </div>
+    <main id="main-content">
+        <!-- 1. HERO: StoryBrand Grunt Test + Personal Brand Positioning -->
+        <section id="top" class="hero">
+            <div class="container">
+                <p class="hero-eyebrow" data-i18n="heroEyebrow">Supply Chain &amp; Operations &middot; Data &amp; AI Systems &middot; Athens, Greece</p>
 
-            <h1>TzoiTzoi</h1>
+                <h1 class="hero-title" data-i18n="heroTitle">Turn complex operations into clear, reliable systems.</h1>
 
-            <div class="profile-meta">
-                <span class="profile-handle">tzoitzoi.com</span>
-                <span class="meta-sep" aria-hidden="true">&middot;</span>
-                <span data-i18n="tagline">One identity, two worlds</span>
-            </div>
+                <p class="hero-lead">
+                    <span data-i18n="heroLeadPrefix">I&rsquo;m </span><strong data-i18n="heroLeadName">Themistoklis Panagiotis Mantzios</strong><span data-i18n="heroLeadSuffix"> (TzoiTzoi) &mdash; a Supply Chain &amp; Operations professional bridging hands-on warehouse, logistics, and public procurement experience with ERP data, operational KPI reporting, and practical AI automation.</span>
+                </p>
 
-            <p class="profile-bio" data-i18n-html="bioHtml">
-                Hey, I&rsquo;m <strong>TzoiTzoi</strong>. I build AI and automation tools in the lab, unwind with live gaming and community streams, and ship interactive projects on the web.
-            </p>
-
-            <ul class="profile-tags" aria-label="Areas of interest">
-                <li data-i18n="tagAi">AI &amp; Automation</li>
-                <li data-i18n="tagData">Data Workflows</li>
-                <li data-i18n="tagGaming">Gaming &amp; Streams</li>
-                <li data-i18n="tagWeb">Web Projects</li>
-            </ul>
-        </header>
-
-        <main class="main-content">
-            <!-- Two Worlds -->
-            <section class="worlds-section" aria-labelledby="worlds-heading">
-                <div class="section-header">
-                    <span class="section-kicker" data-i18n="spacesKicker">Spaces</span>
-                    <h2 id="worlds-heading" data-i18n="spacesHeading">Explore My Worlds</h2>
+                <div class="hero-actions">
+                    <a id="hero-primary-cta" href="#contact" class="btn btn--primary" data-i18n="heroPrimaryCta">Connect on LinkedIn</a>
+                    <a id="hero-secondary-cta" href="#experience" class="btn btn--secondary" data-i18n="heroSecondaryCta">View Track Record</a>
                 </div>
 
-                <div class="worlds-grid">
-                    <!-- Labs -->
-                    <a id="world-labs" href="https://labs.tzoitzoi.com" class="world-card card-labs">
-                        <div class="world-card-head">
-                            <span class="world-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M9 3h6"/>
-                                    <path d="M10 3v6.5L5.2 18a2 2 0 0 0 1.7 3h10.2a2 2 0 0 0 1.7-3L14 9.5V3"/>
-                                    <path d="M8.5 14h7"/>
-                                </svg>
-                            </span>
+                <div class="proof-strip" aria-label="Core credentials">
+                    <div class="proof-item">
+                        <span class="proof-label" data-i18n="proofLabel1">Education &amp; Tech</span>
+                        <span class="proof-value" data-i18n="proofValue1">Supply Chain Systems · Web Dev (EKPA)</span>
+                    </div>
+                    <div class="proof-item">
+                        <span class="proof-label" data-i18n="proofLabel2">Operational Scope</span>
+                        <span class="proof-value" data-i18n="proofValue2">Greece &amp; Germany · 10+ Team Leadership</span>
+                    </div>
+                    <div class="proof-item">
+                        <span class="proof-label" data-i18n="proofLabel3">Systems &amp; Analytics</span>
+                        <span class="proof-value" data-i18n="proofValue3">SoftOne ERP · RF Scanning · Excel KPIs</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. THE STAKES / PROBLEM: StoryBrand External, Internal, Philosophical -->
+        <section id="stakes" class="section-band section-band--stone">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker" data-i18n="stakesKicker">The Challenge</span>
+                    <h2 class="section-title" data-i18n="stakesTitle">Operational friction quietly drains time, accuracy, and performance.</h2>
+                    <p class="section-lead" data-i18n="stakesLead">Most supply chain bottlenecks do not stem from a lack of effort &mdash; they stem from fragmented data, inefficient floor workflows, and decisions made without clear operational visibility.</p>
+                </div>
+
+                <div class="stakes-grid">
+                    <article class="stake-item reveal">
+                        <span class="stake-num">01</span>
+                        <h3 data-i18n="stake1Title">Inventory Discrepancies</h3>
+                        <p data-i18n="stake1Desc">When ERP records drift from physical stock and spreadsheets operate in silos, teams spend their day reacting to errors instead of preventing them.</p>
+                    </article>
+
+                    <article class="stake-item reveal">
+                        <span class="stake-num">02</span>
+                        <h3 data-i18n="stake2Title">Execution Bottlenecks</h3>
+                        <p data-i18n="stake2Desc">Suboptimal warehouse layouts, slow picking routines, and uncoordinated handoffs between functions turn daily dispatches into avoidable delivery delays.</p>
+                    </article>
+
+                    <article class="stake-item reveal">
+                        <span class="stake-num">03</span>
+                        <h3 data-i18n="stake3Title">Guesswork Over Visibility</h3>
+                        <p data-i18n="stake3Desc">Daily operations should not depend on constant firefighting. Every organisation deserves structured processes and reliable KPIs that make execution predictable.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. THE GUIDE: Empathy + Authority (StoryBrand) & Human Identity (Sordell) -->
+        <section id="guide" class="section-band">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker" data-i18n="guideKicker">Your Guide</span>
+                    <h2 class="section-title" data-i18n="guideTitle">Grounded in daily operations. Focused on data-driven consulting.</h2>
+                </div>
+
+                <div class="guide-grid">
+                    <div class="guide-story reveal">
+                        <p data-i18n="guideP1">
+                            I know how quickly a plan that looks solid on paper breaks down during a busy morning dispatch. Having led a 10+ person warehouse team in Athens, coordinated client records logistics and digitisation, managed Greek public procurement under Law 4412/2016, and worked in German logistics operations in Flensburg, I approach operational challenges from the ground up.
+                        </p>
+                        <p>
+                            <span data-i18n="guideP2Prefix">My focus is bringing </span><strong data-i18n="guideP2Strong">accurate data, efficient processes, and cross-functional coordination</strong><span data-i18n="guideP2Suffix"> together &mdash; combining SoftOne ERP, RF scanning, Excel KPI reporting, and formal Web Development training to solve operational challenges across organisations.</span>
+                        </p>
+                        <p>
+                            <span data-i18n="guideP3Prefix">And why </span><strong>TzoiTzoi</strong><span data-i18n="guideP3Suffix">? Because an authentic personal brand reflects the whole person, not a static CV. Alongside supply chain and operations, TzoiTzoi is where I build practical AI tools in the lab, ship calm educational web apps for children, and connect with online communities.</span>
+                        </p>
+
+                        <blockquote class="guide-quote" data-i18n="guideQuote">
+                            &ldquo;Strong operations are not about working harder inside chaos &mdash; they are about building clear systems where accurate data and people work in sync.&rdquo;
+                        </blockquote>
+                    </div>
+
+                    <aside class="authority-ledger reveal" aria-labelledby="ledger-heading">
+                        <div class="ledger-header">
+                            <h3 id="ledger-heading" class="ledger-title" data-i18n="ledgerTitle">Profile Snapshot</h3>
+                            <span class="ledger-badge" data-i18n="ledgerBadge">Athens, Greece</span>
+                        </div>
+                        <ul class="ledger-list">
+                            <li>
+                                <span class="ledger-key" data-i18n="ledgerKey1">Education &amp; Certifications</span>
+                                <span class="ledger-val" data-i18n="ledgerVal1">Supply Chain Systems Management (TEI of Central Macedonia) · Web Developer &amp; Marketing/Brand (EKPA) · International Trade &amp; Digital Tech (City Unity, 2025)</span>
+                            </li>
+                            <li>
+                                <span class="ledger-key" data-i18n="ledgerKey2">Operational Leadership</span>
+                                <span class="ledger-val" data-i18n="ledgerVal2">Finished Goods Warehouse (10+ Team), Layout &amp; Picking Optimization, Stock Audits, Express &amp; Customs Dispatch (DE)</span>
+                            </li>
+                            <li>
+                                <span class="ledger-key" data-i18n="ledgerKey3">Systems &amp; Analytics</span>
+                                <span class="ledger-val" data-i18n="ledgerVal3">SoftOne ERP, CRM, RF Scanning Systems, Advanced Excel (Pivot Tables, Operational KPIs), AI &amp; Automation</span>
+                            </li>
+                            <li>
+                                <span class="ledger-key" data-i18n="ledgerKey4">Compliance &amp; Languages</span>
+                                <span class="ledger-val" data-i18n="ledgerVal4">Public Procurement (Greek Law 4412/2016) · Greek (Native), English (B2), German (B1)</span>
+                            </li>
+                            <li>
+                                <span class="ledger-key" data-i18n="ledgerKey5">Career Direction</span>
+                                <span class="ledger-val" data-i18n="ledgerVal5">Supply Chain &amp; Operations Consulting</span>
+                            </li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. THE PLAN: 3 Simple Steps to Operational Clarity (StoryBrand #4) -->
+        <section id="approach" class="section-band section-band--stone">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker" data-i18n="planKicker">The Approach</span>
+                    <h2 class="section-title" data-i18n="planTitle">A clear 3-step framework from operational friction to control.</h2>
+                    <p class="section-lead" data-i18n="planLead">Whether contributing to a consulting engagement or managing daily operations, measurable improvement follows a disciplined sequence.</p>
+                </div>
+
+                <div class="plan-grid">
+                    <article class="plan-card reveal">
+                        <span class="plan-step-label" data-i18n="step1Label">Step 01</span>
+                        <h3 data-i18n="step1Title">Operational Diagnosis</h3>
+                        <p data-i18n="step1Desc">Map warehouse layouts, picking processes, inventory records, and cross-functional handoffs to pinpoint where accuracy and time are lost.</p>
+                    </article>
+
+                    <article class="plan-card reveal">
+                        <span class="plan-step-label" data-i18n="step2Label">Step 02</span>
+                        <h3 data-i18n="step2Title">Data &amp; KPI Visibility</h3>
+                        <p data-i18n="step2Desc">Structure ERP inventory monitoring and Excel Pivot Table KPI reporting (lead time, stock accuracy, delays) so decisions rely on verified data.</p>
+                    </article>
+
+                    <article class="plan-card reveal">
+                        <span class="plan-step-label" data-i18n="step3Label">Step 03</span>
+                        <h3 data-i18n="step3Title">Process Optimization</h3>
+                        <p data-i18n="step3Desc">Refine daily workflows and apply practical automation to maintain stock accuracy, reduce delivery delays, and sustain reliable execution.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. TRACK RECORD: Proof Over Claims (Sordell "Receipts") -->
+        <section id="experience" class="section-band">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker" data-i18n="expKicker">Track Record</span>
+                    <h2 class="section-title" data-i18n="expTitle">Hands-on experience across Greece and Germany — private logistics to public procurement.</h2>
+                    <p class="section-lead" data-i18n="expLead">Direct operational accountability across warehouses, international dispatch, records digitisation, and public tenders.</p>
+                </div>
+
+                <div class="experience-list">
+                    <!-- Kavouras Ltd. -->
+                    <article class="exp-row reveal">
+                        <div class="exp-meta">
+                            <span class="exp-tag" data-i18n="exp1Tag">Jan 2025 &ndash; Present &middot; Athens</span>
+                            <h3 class="exp-org">Kavouras Ltd.</h3>
+                            <span class="exp-role" data-i18n="exp1Role">Warehouse Manager</span>
+                        </div>
+                        <div class="exp-body">
+                            <p class="exp-summary" data-i18n="exp1Summary">
+                                Managing the finished goods warehouse and leading a team of 10+ staff, with SKU and stock monitoring via SoftOne ERP. Reorganised shelving and warehouse layouts for faster order picking, conducted inventory audits to maintain high stock accuracy, and reduced delivery delays through workflow restructuring.
+                            </p>
+                            <ul class="exp-outcomes" aria-label="Key areas at Kavouras Ltd.">
+                                <li data-i18n="exp1Pill1">SoftOne ERP &amp; Audits</li>
+                                <li data-i18n="exp1Pill2">10+ Team Leadership</li>
+                                <li data-i18n="exp1Pill3">Layout &amp; Picking Optimization</li>
+                                <li data-i18n="exp1Pill4">Delivery Delay Reduction</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- The Records Hub S.A. -->
+                    <article class="exp-row reveal">
+                        <div class="exp-meta">
+                            <span class="exp-tag" data-i18n="exp2Tag">May 2023 &ndash; Nov 2024 &middot; Heraklion</span>
+                            <h3 class="exp-org">The Records Hub S.A.</h3>
+                            <span class="exp-role" data-i18n="exp2Role">Logistics Manager (promoted from Digitisation)</span>
+                        </div>
+                        <div class="exp-body">
+                            <p class="exp-summary" data-i18n="exp2Summary">
+                                Promoted from Digitisation Officer to Logistics Manager. Managed and optimised physical archive flows (receiving, indexing, storage, returns), coordinated client transports, supervised digitisation quality, and enforced strict security and confidentiality protocols.
+                            </p>
+                            <ul class="exp-outcomes" aria-label="Key areas at The Records Hub S.A.">
+                                <li data-i18n="exp2Pill1">Physical &amp; Digital Archive Flows</li>
+                                <li data-i18n="exp2Pill2">Transport Coordination</li>
+                                <li data-i18n="exp2Pill3">Data Confidentiality &amp; Security</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Municipality of Hersonissos -->
+                    <article class="exp-row reveal">
+                        <div class="exp-meta">
+                            <span class="exp-tag" data-i18n="exp3Tag">Sep 2020 &ndash; Apr 2023 &middot; Heraklion</span>
+                            <h3 class="exp-org" data-i18n="exp3Org">Municipality of Hersonissos</h3>
+                            <span class="exp-role" data-i18n="exp3Role">Procurement Department</span>
+                        </div>
+                        <div class="exp-body">
+                            <p class="exp-summary" data-i18n="exp3Summary">
+                                Executed public procurement procedures under Greek Law 4412/2016 over 2.5+ years, building strong discipline in administrative control, tender documentation, regulatory compliance, and institutional coordination.
+                            </p>
+                            <ul class="exp-outcomes" aria-label="Key areas at Municipality of Hersonissos">
+                                <li data-i18n="exp3Pill1">Greek Law 4412/2016</li>
+                                <li data-i18n="exp3Pill2">Public Procurement</li>
+                                <li data-i18n="exp3Pill3">Administrative Control</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- International Logistics in Germany -->
+                    <article class="exp-row reveal">
+                        <div class="exp-meta">
+                            <span class="exp-tag" data-i18n="exp4Tag">Jun 2018 &ndash; Oct 2019 &middot; Flensburg, DE</span>
+                            <h3 class="exp-org">Cella Logistics &amp; DTK Logistics GmbH</h3>
+                            <span class="exp-role" data-i18n="exp4Role">Warehouse &amp; Dispatch Operations</span>
+                        </div>
+                        <div class="exp-body">
+                            <p class="exp-summary" data-i18n="exp4Summary">
+                                Hands-on international logistics experience in Germany coordinating parcel and pallet dispatches, processing Express and customs orders, preparing and verifying loading lists, executing orders via RF scanners, and managing inbound goods and returns.
+                            </p>
+                            <ul class="exp-outcomes" aria-label="Key areas in Germany logistics">
+                                <li data-i18n="exp4Pill1">Express &amp; Customs Orders</li>
+                                <li data-i18n="exp4Pill2">Loading Lists &amp; RF Scanning</li>
+                                <li data-i18n="exp4Pill3">International Logistics (DE)</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. THE TZOITZOI ECOSYSTEM: Personal Brand Pillars (Competence + Humanity) -->
+        <section id="ecosystem" class="section-band section-band--stone">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker" data-i18n="ecoKicker">The TzoiTzoi Ecosystem</span>
+                    <h2 class="section-title" data-i18n="ecoTitle">Where I build with AI, ship live products, and stay human.</h2>
+                    <p class="section-lead" data-i18n="ecoLead">People work with people, not resumes. Beyond supply chain and operations, these are the digital spaces and live web projects I actively build and maintain.</p>
+                </div>
+
+                <!-- Two Worlds -->
+                <div class="ecosystem-worlds">
+                    <a id="world-labs" href="https://labs.tzoitzoi.com" class="world-card card-labs reveal" rel="noopener noreferrer">
+                        <div class="world-card-top">
+                            <span class="world-kicker" data-i18n="labsSubtitle">AI &middot; Data &middot; Automation</span>
                             <span class="world-arrow" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M7 17L17 7"/>
@@ -93,23 +329,13 @@
                             </span>
                         </div>
                         <h3>TzoiTzoi Labs</h3>
-                        <div class="subtitle" data-i18n="labsSubtitle">AI &middot; Data &middot; Automation</div>
-                        <p data-i18n="labsDesc">Experiments in artificial intelligence, data workflows, and practical automation tools.</p>
+                        <p data-i18n="labsDesc">Practical experiments in artificial intelligence, data workflows, and automation tools designed to simplify repetitive operational tasks.</p>
                         <span class="card-domain">labs.tzoitzoi.com</span>
                     </a>
 
-                    <!-- Gamer -->
-                    <a id="world-gamer" href="https://gamer.tzoitzoi.com" class="world-card card-gamer">
-                        <div class="world-card-head">
-                            <span class="world-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <line x1="6" y1="12" x2="10" y2="12"/>
-                                    <line x1="8" y1="10" x2="8" y2="14"/>
-                                    <line x1="15" y1="13" x2="15.01" y2="13"/>
-                                    <line x1="18" y1="11" x2="18.01" y2="11"/>
-                                    <rect x="2" y="6" width="20" height="12" rx="4"/>
-                                </svg>
-                            </span>
+                    <a id="world-gamer" href="https://gamer.tzoitzoi.com" class="world-card card-gamer reveal" rel="noopener noreferrer">
+                        <div class="world-card-top">
+                            <span class="world-kicker" data-i18n="gamerSubtitle">Gaming &middot; Twitch &middot; Community</span>
                             <span class="world-arrow" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M7 17L17 7"/>
@@ -118,90 +344,111 @@
                             </span>
                         </div>
                         <h3>TzoiTzoi Gamer</h3>
-                        <div class="subtitle" data-i18n="gamerSubtitle">Gaming &middot; Twitch &middot; Community</div>
-                        <p data-i18n="gamerDesc">Live streams, gameplay sessions, and a welcoming corner for gamers to hang out.</p>
+                        <p data-i18n="gamerDesc">Live streams, gameplay sessions, and a welcoming corner for gamers &mdash; keeping creativity, community, and play part of the story.</p>
                         <span class="card-domain">gamer.tzoitzoi.com</span>
                     </a>
                 </div>
-            </section>
 
-            <!-- Live Projects -->
-            <section class="projects-section" aria-labelledby="projects-heading">
-                <div class="section-header">
-                    <span class="section-kicker" data-i18n="projectsKicker">Currently Online</span>
-                    <h2 id="projects-heading" data-i18n="projectsHeading">Live Projects</h2>
-                    <p data-i18n="projectsSubtitle">Interactive web apps and platforms you can jump into right now.</p>
-                </div>
-
-                <div class="projects-list">
-                    <!-- TzoiTzoi Game -->
-                    <a id="project-game" href="https://game.tzoitzoi.com/" class="project-card" target="_blank" rel="noopener noreferrer">
-                        <div class="project-card-top">
-                            <span class="project-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <polygon points="5 3 19 12 5 21 5 3"/>
-                                </svg>
-                            </span>
+                <!-- Live Shipped Projects -->
+                <div class="projects-grid">
+                    <a id="project-kids" href="https://kids.tzoitzoi.com/en/" class="project-card reveal" target="_blank" rel="noopener noreferrer">
+                        <div class="project-top">
                             <span class="project-status">
                                 <span class="status-dot" aria-hidden="true"></span>
-                                <span data-i18n="statusOnline">Online</span>
-                            </span>
-                        </div>
-                        <h3>TzoiTzoi Game</h3>
-                        <p data-i18n="gameDesc">Play and explore the live web game project hosted on the TzoiTzoi network.</p>
-                        <span class="project-link">
-                            game.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
-                            <span class="sr-only" data-i18n="opensNewTab"> (opens in a new tab)</span>
-                        </span>
-                    </a>
-
-                    <!-- TzoiTzoi Kids -->
-                    <a id="project-kids" href="https://kids.tzoitzoi.com/en/" class="project-card" target="_blank" rel="noopener noreferrer">
-                        <div class="project-card-top">
-                            <span class="project-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-                                </svg>
-                            </span>
-                            <span class="project-status">
-                                <span class="status-dot" aria-hidden="true"></span>
-                                <span data-i18n="statusOnline">Online</span>
+                                <span data-i18n="statusOnline">Live Project</span>
                             </span>
                         </div>
                         <h3 data-i18n="kidsTitle">TzoiTzoi Kids</h3>
-                        <p data-i18n="kidsDesc">A calm, ad-free platform for kids (ages 3&ndash;7) featuring Loumis &amp; His Friends: interactive storybooks, 7 educational games, printable coloring pages, and a collectible sticker album.</p>
+                        <p data-i18n="kidsDesc">A calm, ad-free platform for children (ages 3&ndash;7) featuring Loumis &amp; His Friends: interactive storybooks, 7 educational games, printable coloring pages, and a collectible sticker album.</p>
                         <span class="project-link">
                             kids.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
                             <span class="sr-only" data-i18n="opensNewTab"> (opens in a new tab)</span>
                         </span>
                     </a>
-                </div>
-            </section>
 
-            <!-- Personal Bio Note & Share -->
-            <section class="bio-card" aria-labelledby="about-heading">
-                <h2 id="about-heading" data-i18n="aboutHeading">Behind TzoiTzoi</h2>
-                <p data-i18n="aboutBody">
-                    This page is my central home on the web &mdash; a simple place that brings together two sides of what I enjoy most: building smart tools with AI and data, and sharing good times through gaming and live projects. Pick a world above or try something live.
-                </p>
-
-                <div class="bio-actions">
-                    <button id="copy-bio-link" type="button" class="share-btn" data-url="https://tzoitzoi.com/">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
-                        </svg>
-                        <span class="share-btn-label" data-i18n="copyLink">Copy page link</span>
-                    </button>
-                    <span class="contact-note" data-i18n="contactNote">Direct contact &middot; Coming soon</span>
+                    <a id="project-game" href="https://game.tzoitzoi.com/" class="project-card reveal" target="_blank" rel="noopener noreferrer">
+                        <div class="project-top">
+                            <span class="project-status">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span data-i18n="statusOnline">Live Project</span>
+                            </span>
+                        </div>
+                        <h3>TzoiTzoi Game</h3>
+                        <p data-i18n="gameDesc">An interactive live web game hosted on the TzoiTzoi network &mdash; designed, built, and playable directly in the browser.</p>
+                        <span class="project-link">
+                            game.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
+                            <span class="sr-only" data-i18n="opensNewTab"> (opens in a new tab)</span>
+                        </span>
+                    </a>
                 </div>
-            </section>
-        </main>
-    </div>
+            </div>
+        </section>
+
+        <!-- 7. DIRECT CTA & CONTACT: StoryBrand Closing Vision (Privacy-First: LinkedIn, no public email) -->
+        <section id="contact" class="section-band section-band--ink">
+            <div class="container">
+                <div class="cta-panel reveal">
+                    <span class="section-kicker" data-i18n="ctaKicker">Let&rsquo;s Connect</span>
+                    <h2 class="section-title" data-i18n="ctaTitle">Ready to bring clarity and reliability to your operations?</h2>
+                    <p class="section-lead" data-i18n="ctaLead">
+                        Whether you are recruiting for a Supply Chain &amp; Operations Consulting team, improving warehouse and ERP workflows, or exploring practical AI automation &mdash; connect directly via LinkedIn.
+                    </p>
+
+                    <div class="cta-actions">
+                        <a id="cta-linkedin-btn" href="https://www.linkedin.com/in/themismantzios/" target="_blank" rel="noopener noreferrer" class="btn btn--light">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                            <span data-i18n="ctaLinkedinBtn">Connect on LinkedIn</span>
+                        </a>
+
+                        <button id="copy-bio-link" type="button" class="btn btn--outline-light" data-url="https://tzoitzoi.com/">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                            </svg>
+                            <span class="share-btn-label" data-i18n="copyLink">Copy page link</span>
+                        </button>
+                    </div>
+
+                    <div class="cta-meta">
+                        <span data-i18n="ctaLocation">Athens, Greece</span>
+                        <span class="cta-meta-sep" aria-hidden="true">&middot;</span>
+                        <span>tzoitzoi.com</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer class="site-footer">
-        &copy; 2026 TzoiTzoi &middot; tzoitzoi.com
+        <div class="container footer-inner">
+            <span>&copy; 2026 TzoiTzoi &middot; tzoitzoi.com</span>
+            <div class="footer-links">
+                <a href="https://labs.tzoitzoi.com" rel="noopener noreferrer">Labs</a>
+                <a href="https://gamer.tzoitzoi.com" rel="noopener noreferrer">Gamer</a>
+                <a href="https://kids.tzoitzoi.com/en/" id="footer-kids-link" rel="noopener noreferrer">Kids</a>
+                <a href="https://www.linkedin.com/in/themismantzios/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <button id="cookie-settings-trigger" type="button" class="footer-link-btn" data-i18n="cookieSettingsLink">Cookie Settings</button>
+            </div>
+        </div>
     </footer>
+
+    <!-- GDPR / ePrivacy Cookie & Storage Notice -->
+    <aside id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-banner-title" aria-describedby="cookie-banner-desc" hidden>
+        <div class="cookie-banner-head">
+            <h2 id="cookie-banner-title" class="cookie-banner-title" data-i18n="cookieTitle">Cookies &amp; Privacy Preferences</h2>
+        </div>
+        <p id="cookie-banner-desc" class="cookie-banner-text" data-i18n="cookieDesc">
+            This site does not use advertising or tracking cookies. Essential local storage remembers your consent choice. With your permission, we also store your language preference (EL/EN) and perform a country-level IP lookup to display the site in your language automatically.
+        </p>
+        <div class="cookie-banner-actions">
+            <button id="cookie-accept-btn" type="button" class="btn btn--primary btn--sm" data-i18n="cookieAccept">Accept All</button>
+            <button id="cookie-essential-btn" type="button" class="btn btn--secondary btn--sm" data-i18n="cookieEssential">Essential Only</button>
+        </div>
+    </aside>
 
     <script src="js/main.js" defer></script>
 </body>
