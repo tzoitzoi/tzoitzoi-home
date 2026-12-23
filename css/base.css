@@ -170,7 +170,7 @@ body {
     background: var(--surface-card);
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-pill);
-    padding: 3px;
+    padding: 3px 5px;
     gap: 2px;
 }
 
@@ -179,13 +179,15 @@ body {
     border: none;
     background: transparent;
     color: var(--text-tertiary);
+    text-decoration: none;
     font-family: var(--font-mono);
     font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.04em;
-    padding: 0.28rem 0.6rem;
+    padding: 0.28rem 0.55rem;
     border-radius: var(--radius-pill);
     cursor: pointer;
+    line-height: 1.2;
     transition: background-color var(--transition-fast), color var(--transition-fast);
 }
 
@@ -193,9 +195,18 @@ body {
     color: var(--text-primary);
 }
 
+.lang-btn[aria-current="page"],
 .lang-btn[aria-pressed="true"] {
     background: var(--bg-ink);
     color: var(--text-on-ink);
+}
+
+.lang-sep {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--border-strong);
+    user-select: none;
+    padding: 0 1px;
 }
 
 /* ---------- Editorial Section Bands ---------- */
