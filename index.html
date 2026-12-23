@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="TzoiTzoi — One identity, two worlds. Personal hub connecting TzoiTzoi Labs (AI, Data &amp; Automation), TzoiTzoi Gamer (Gaming &amp; Streams), and live web projects.">
+    <meta name="description" content="TzoiTzoi — One identity, two worlds. Personal hub connecting TzoiTzoi Labs (AI, Data &amp; Automation), TzoiTzoi Gamer (Gaming &amp; Streams), TzoiTzoi Kids, and live web projects.">
     <meta property="og:title" content="TzoiTzoi — One identity. Two worlds.">
-    <meta property="og:description" content="Personal hub connecting TzoiTzoi Labs, TzoiTzoi Gamer, and live interactive web projects.">
+    <meta property="og:description" content="Personal hub connecting TzoiTzoi Labs, TzoiTzoi Gamer, TzoiTzoi Kids, and live interactive web projects.">
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://tzoitzoi.com/">
     <meta property="og:site_name" content="TzoiTzoi">
@@ -14,7 +14,7 @@
     <title>TzoiTzoi — One identity. Two worlds.</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
@@ -22,6 +22,14 @@
 <body>
 
     <div class="container">
+        <!-- Top Utility Bar: Language Switcher -->
+        <div class="top-bar">
+            <div class="lang-switcher" role="group" aria-label="Language selection">
+                <button id="lang-el" type="button" class="lang-btn" data-lang="el" aria-pressed="false">ΕΛ</button>
+                <button id="lang-en" type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            </div>
+        </div>
+
         <!-- Personal Profile / Bio Hero -->
         <header class="profile-header">
             <div class="profile-avatar" aria-hidden="true">
@@ -43,18 +51,18 @@
             <div class="profile-meta">
                 <span class="profile-handle">tzoitzoi.com</span>
                 <span class="meta-sep" aria-hidden="true">&middot;</span>
-                <span>One identity, two worlds</span>
+                <span data-i18n="tagline">One identity, two worlds</span>
             </div>
 
-            <p class="profile-bio">
+            <p class="profile-bio" data-i18n-html="bioHtml">
                 Hey, I&rsquo;m <strong>TzoiTzoi</strong>. I build AI and automation tools in the lab, unwind with live gaming and community streams, and ship interactive projects on the web.
             </p>
 
             <ul class="profile-tags" aria-label="Areas of interest">
-                <li>AI &amp; Automation</li>
-                <li>Data Workflows</li>
-                <li>Gaming &amp; Streams</li>
-                <li>Web Projects</li>
+                <li data-i18n="tagAi">AI &amp; Automation</li>
+                <li data-i18n="tagData">Data Workflows</li>
+                <li data-i18n="tagGaming">Gaming &amp; Streams</li>
+                <li data-i18n="tagWeb">Web Projects</li>
             </ul>
         </header>
 
@@ -62,8 +70,8 @@
             <!-- Two Worlds -->
             <section class="worlds-section" aria-labelledby="worlds-heading">
                 <div class="section-header">
-                    <span class="section-kicker">Spaces</span>
-                    <h2 id="worlds-heading">Explore My Worlds</h2>
+                    <span class="section-kicker" data-i18n="spacesKicker">Spaces</span>
+                    <h2 id="worlds-heading" data-i18n="spacesHeading">Explore My Worlds</h2>
                 </div>
 
                 <div class="worlds-grid">
@@ -85,8 +93,8 @@
                             </span>
                         </div>
                         <h3>TzoiTzoi Labs</h3>
-                        <div class="subtitle">AI &middot; Data &middot; Automation</div>
-                        <p>Experiments in artificial intelligence, data workflows, and practical automation tools.</p>
+                        <div class="subtitle" data-i18n="labsSubtitle">AI &middot; Data &middot; Automation</div>
+                        <p data-i18n="labsDesc">Experiments in artificial intelligence, data workflows, and practical automation tools.</p>
                         <span class="card-domain">labs.tzoitzoi.com</span>
                     </a>
 
@@ -110,8 +118,8 @@
                             </span>
                         </div>
                         <h3>TzoiTzoi Gamer</h3>
-                        <div class="subtitle">Gaming &middot; Twitch &middot; Community</div>
-                        <p>Live streams, gameplay sessions, and a welcoming corner for gamers to hang out.</p>
+                        <div class="subtitle" data-i18n="gamerSubtitle">Gaming &middot; Twitch &middot; Community</div>
+                        <p data-i18n="gamerDesc">Live streams, gameplay sessions, and a welcoming corner for gamers to hang out.</p>
                         <span class="card-domain">gamer.tzoitzoi.com</span>
                     </a>
                 </div>
@@ -120,9 +128,9 @@
             <!-- Live Projects -->
             <section class="projects-section" aria-labelledby="projects-heading">
                 <div class="section-header">
-                    <span class="section-kicker">Currently Online</span>
-                    <h2 id="projects-heading">Live Projects</h2>
-                    <p>Interactive web apps and experiments you can jump into right now.</p>
+                    <span class="section-kicker" data-i18n="projectsKicker">Currently Online</span>
+                    <h2 id="projects-heading" data-i18n="projectsHeading">Live Projects</h2>
+                    <p data-i18n="projectsSubtitle">Interactive web apps and platforms you can jump into right now.</p>
                 </div>
 
                 <div class="projects-list">
@@ -136,38 +144,35 @@
                             </span>
                             <span class="project-status">
                                 <span class="status-dot" aria-hidden="true"></span>
-                                Online
+                                <span data-i18n="statusOnline">Online</span>
                             </span>
                         </div>
                         <h3>TzoiTzoi Game</h3>
-                        <p>Play and explore the live web game project hosted on the TzoiTzoi network.</p>
+                        <p data-i18n="gameDesc">Play and explore the live web game project hosted on the TzoiTzoi network.</p>
                         <span class="project-link">
                             game.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
-                            <span class="sr-only"> (opens in a new tab)</span>
+                            <span class="sr-only" data-i18n="opensNewTab"> (opens in a new tab)</span>
                         </span>
                     </a>
 
-                    <!-- AetherForge -->
-                    <a id="project-aetherforge" href="https://aetherforge.tzoitzoi.com/" class="project-card" target="_blank" rel="noopener noreferrer">
+                    <!-- TzoiTzoi Kids -->
+                    <a id="project-kids" href="https://kids.tzoitzoi.com/en/" class="project-card" target="_blank" rel="noopener noreferrer">
                         <div class="project-card-top">
                             <span class="project-icon" aria-hidden="true">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/>
-                                    <path d="M12 12l8-4.5"/>
-                                    <path d="M12 12v9"/>
-                                    <path d="M12 12L4 7.5"/>
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
                                 </svg>
                             </span>
                             <span class="project-status">
                                 <span class="status-dot" aria-hidden="true"></span>
-                                Online
+                                <span data-i18n="statusOnline">Online</span>
                             </span>
                         </div>
-                        <h3>AetherForge</h3>
-                        <p>Visit AetherForge live online &mdash; an active creation from the TzoiTzoi ecosystem.</p>
+                        <h3 data-i18n="kidsTitle">TzoiTzoi Kids</h3>
+                        <p data-i18n="kidsDesc">A calm, ad-free platform for kids (ages 3&ndash;7) featuring Loumis &amp; His Friends: interactive storybooks, 7 educational games, printable coloring pages, and a collectible sticker album.</p>
                         <span class="project-link">
-                            aetherforge.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
-                            <span class="sr-only"> (opens in a new tab)</span>
+                            kids.tzoitzoi.com <span aria-hidden="true">&#8599;</span>
+                            <span class="sr-only" data-i18n="opensNewTab"> (opens in a new tab)</span>
                         </span>
                     </a>
                 </div>
@@ -175,8 +180,8 @@
 
             <!-- Personal Bio Note & Share -->
             <section class="bio-card" aria-labelledby="about-heading">
-                <h2 id="about-heading">Behind TzoiTzoi</h2>
-                <p>
+                <h2 id="about-heading" data-i18n="aboutHeading">Behind TzoiTzoi</h2>
+                <p data-i18n="aboutBody">
                     This page is my central home on the web &mdash; a simple place that brings together two sides of what I enjoy most: building smart tools with AI and data, and sharing good times through gaming and live projects. Pick a world above or try something live.
                 </p>
 
@@ -186,9 +191,9 @@
                             <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
                             <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
                         </svg>
-                        <span class="share-btn-label">Copy page link</span>
+                        <span class="share-btn-label" data-i18n="copyLink">Copy page link</span>
                     </button>
-                    <span class="contact-note">Direct contact &middot; Coming soon</span>
+                    <span class="contact-note" data-i18n="contactNote">Direct contact &middot; Coming soon</span>
                 </div>
             </section>
         </main>
@@ -198,33 +203,6 @@
         &copy; 2026 TzoiTzoi &middot; tzoitzoi.com
     </footer>
 
-    <script>
-        (function () {
-            const copyBtn = document.getElementById("copy-bio-link");
-            if (!copyBtn) return;
-
-            const label = copyBtn.querySelector(".share-btn-label");
-            const defaultText = label ? label.textContent : "Copy page link";
-            let resetTimer;
-
-            copyBtn.addEventListener("click", async function () {
-                const url = copyBtn.getAttribute("data-url") || window.location.href;
-                try {
-                    await navigator.clipboard.writeText(url);
-                    copyBtn.setAttribute("data-copied", "true");
-                    if (label) label.textContent = "Link copied!";
-                } catch {
-                    copyBtn.setAttribute("data-copied", "true");
-                    if (label) label.textContent = "tzoitzoi.com";
-                }
-
-                clearTimeout(resetTimer);
-                resetTimer = setTimeout(function () {
-                    copyBtn.removeAttribute("data-copied");
-                    if (label) label.textContent = defaultText;
-                }, 2000);
-            });
-        })();
-    </script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
