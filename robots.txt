@@ -5,6 +5,8 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://tzoitzoi.com/sitemap.xml
+
 # Block aggressive scrapers and unauthorized crawlers
 User-agent: GPTBot
 Disallow: /

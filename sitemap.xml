@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://tzoitzoi.com/en/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://tzoitzoi.com/en/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://tzoitzoi.com/el/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tzoitzoi.com/en/"/>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://tzoitzoi.com/el/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://tzoitzoi.com/en/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://tzoitzoi.com/el/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tzoitzoi.com/en/"/>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://tzoitzoi.com/en/privacy.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://tzoitzoi.com/en/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://tzoitzoi.com/el/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tzoitzoi.com/en/privacy.html"/>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://tzoitzoi.com/el/privacy.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://tzoitzoi.com/en/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://tzoitzoi.com/el/privacy.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tzoitzoi.com/en/privacy.html"/>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://tzoitzoi.com/en/terms.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://tzoitzoi.com/en/terms.html"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://tzoitzoi.com/el/terms.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tzoitzoi.com/en/terms.html"/>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://tzoitzoi.com/el/terms.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://tzoitzoi.com/en/terms.html"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://tzoitzoi.com/el/terms.html"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://tzoitzoi.com/en/terms.html"/>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+</urlset>
